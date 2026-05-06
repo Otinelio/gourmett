@@ -1,0 +1,294 @@
+.cuisine-login-page {
+  height: 100vh;
+  background: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.cuisine-login-card {
+  text-align: center;
+  background: var(--bg-secondary);
+  padding: 48px;
+  border: 1px solid var(--border-subtle);
+  width: 100%;
+  max-width: 360px;
+}
+
+.cuisine-login-card h1 {
+  font-family: var(--font-display);
+  color: var(--text-primary);
+  margin: 16px 0 4px;
+}
+
+.cuisine-login-card p {
+  color: var(--accent-gold);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 32px;
+}
+
+.cuisine-login-card input {
+  width: 100%;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  padding: 12px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.cuisine-login-card button {
+  width: 100%;
+  background: var(--accent-gold);
+  color: var(--bg-primary);
+  padding: 12px;
+  font-weight: 700;
+}
+
+.cuisine-login-card .error {
+  color: var(--error-red);
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+/* Dashboard */
+.cuisine-page {
+  height: 100vh;
+  background: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+.cuisine-header {
+  height: 64px;
+  padding: 0 24px;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-left .brand {
+  font-family: var(--font-display);
+  font-size: 20px;
+  letter-spacing: 0.04em;
+}
+
+.live-indicator {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(34, 197, 94, 0.1);
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.live-indicator span {
+  font-size: 11px;
+  font-weight: 600;
+  color: #22c55e;
+  text-transform: uppercase;
+}
+
+.pulse-dot {
+  width: 6px;
+  height: 6px;
+  background: #22c55e;
+  border-radius: 50%;
+  animation: livePulse 1.5s infinite;
+}
+
+.header-right {
+  display: flex;
+  gap: 16px;
+}
+
+.clear-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.logout-btn-cuisine {
+  color: var(--text-muted);
+}
+
+/* Kanban */
+.cuisine-kanban {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--border-subtle);
+  overflow: hidden;
+}
+
+.kanban-col {
+  background: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+}
+
+.col-header {
+  padding: 16px 20px;
+  border-bottom: 2px solid;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--bg-secondary);
+}
+
+.col-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.col-count {
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.5;
+}
+
+.col-orders {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.empty-col {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 13px;
+  opacity: 0.2;
+}
+
+/* Order Card */
+.order-card {
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  padding: 16px;
+  border-left: 4px solid #333;
+}
+
+.order-card.status-pending { border-left-color: var(--accent-gold); }
+.order-card.status-preparing { border-left-color: #3b82f6; }
+.order-card.status-ready { border-left-color: #22c55e; }
+.order-card.status-served { border-left-color: #555; opacity: 0.6; }
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.table-num {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent-gold);
+}
+
+.timer {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.card-items {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.item-row {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.item-qty {
+  font-weight: 700;
+  color: var(--accent-gold);
+}
+
+.card-note {
+  background: var(--bg-primary);
+  padding: 8px 12px;
+  border-radius: 4px;
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.card-note p {
+  font-size: 12px;
+  font-style: italic;
+  opacity: 0.7;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-total {
+  font-size: 12px;
+  opacity: 0.4;
+}
+
+.action-btn {
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-transform: uppercase;
+}
+
+.btn-prep { background: #1e3a8a; color: #93c5fd; }
+.btn-ready { background: #14532d; color: #86efac; }
+.btn-served { background: #1c1c1c; color: #888; }
+
+@media (max-width: 1024px) {
+  .cuisine-kanban {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .cuisine-kanban {
+    display: flex;
+    overflow-x: auto;
+  }
+  .kanban-col {
+    min-width: 280px;
+    flex-shrink: 0;
+  }
+}

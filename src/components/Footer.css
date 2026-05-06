@@ -1,0 +1,129 @@
+.footer {
+  background: var(--bg-footer);
+  padding: 0 0 32px;
+  margin-top: 80px;
+}
+
+.footer-separator {
+  width: 100%;
+  height: 1px;
+  background: var(--accent-gold);
+  opacity: 0.3;
+  margin-bottom: 48px;
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr 1fr;
+  gap: 48px;
+}
+
+.footer-logo {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 300;
+  letter-spacing: 0.06em;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.footer-tagline {
+  font-family: var(--font-display);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  color: var(--text-primary);
+  opacity: 0.6;
+  margin-bottom: 16px;
+}
+
+.footer-address {
+  font-size: 13px;
+  color: var(--text-primary);
+  opacity: 0.55;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer-col-title {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent-gold);
+  margin-bottom: 16px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-link {
+  font-size: 13px;
+  color: var(--text-primary);
+  opacity: 0.65;
+  transition: color 200ms ease, opacity 200ms ease;
+}
+
+.footer-link:hover {
+  color: var(--accent-gold);
+  opacity: 1;
+}
+
+.footer-hours {
+  font-size: 13px;
+  color: var(--text-primary);
+  opacity: 0.65;
+  line-height: 1.8;
+}
+
+.footer-closed {
+  color: var(--error-red);
+  opacity: 0.8;
+}
+
+.footer-socials {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+}
+
+.footer-social-icon {
+  color: var(--text-primary);
+  transition: color 200ms ease;
+}
+
+.footer-social-icon:hover {
+  color: var(--accent-gold);
+}
+
+.footer-legal {
+  text-align: center;
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 40px;
+  padding: 0 32px;
+}
+
+@media (max-width: 768px) {
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    text-align: center;
+  }
+  .footer-address {
+    justify-content: center;
+  }
+  .footer-socials {
+    justify-content: center;
+  }
+  .footer {
+    padding-bottom: 80px;
+  }
+}
